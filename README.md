@@ -1,0 +1,1 @@
+# Bachelorarbeit-Einordnung-ICOR-in-ICC
